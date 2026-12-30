@@ -4,17 +4,17 @@
       "alignment_resid_ranges": [
         [
           0,
-          205
+          211
         ],
         [
-          207,
-          277
+          217,
+          289
         ]
       ],
       "metric_resid_ranges": [
         [
-          207,
-          246
+          217,
+          258
         ]
       ]
     }
@@ -23,14 +23,14 @@
     "9EPP_R": {
       "alignment_resid_ranges": [
         [
-          0,
-          288
+          3,
+          287
         ]
       ],
       "metric_resid_ranges": [
         [
-          201,
-          257
+          219,
+          256
         ]
       ]
     },
@@ -38,13 +38,13 @@
       "alignment_resid_ranges": [
         [
           0,
-          226
+          225
         ]
       ],
       "metric_resid_ranges": [
         [
-          179,
-          198
+          183,
+          197
         ]
       ]
     }
